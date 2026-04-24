@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#0a0e1f"/>
+  
+  <!-- Upload box -->
+  <rect x="80" y="80" width="240" height="140" fill="none" stroke="#00d9ff" stroke-width="3" stroke-dasharray="10,5" rx="10"/>
+  
+  <!-- Arrow down -->
+  <path d="M 200 100 L 200 160" stroke="#a855f7" stroke-width="4" fill="none"/>
+  <path d="M 180 140 L 200 160 L 220 140" stroke="#a855f7" stroke-width="3" fill="none"/>
+  
+  <!-- CSV icon -->
+  <rect x="170" y="110" width="60" height="30" fill="#a855f7" rx="3"/>
+  <text x="200" y="130" font-size="16" fill="#f0f9ff" text-anchor="middle" font-weight="bold">CSV</text>
+  
+  <!-- Data points -->
+  <circle cx="100" cy="220" r="6" fill="#00d9ff"/>
+  <circle cx="150" cy="220" r="6" fill="#fbbf24"/>
+  <circle cx="250" cy="220" r="6" fill="#10b981"/>
+  <circle cx="300" cy="220" r="6" fill="#ff6b35"/>
+  
+  <!-- Text -->
+  <text x="200" y="260" font-size="16" fill="#f0f9ff" text-anchor="middle" font-weight="bold">Upload Your Data</text>
+</svg>

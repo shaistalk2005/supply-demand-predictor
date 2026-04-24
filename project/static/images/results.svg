@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#0a0e1f"/>
+  
+  <!-- Success checkmark -->
+  <circle cx="200" cy="120" r="50" fill="none" stroke="#10b981" stroke-width="3"/>
+  <path d="M 170 120 L 190 140 L 230 100" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Rising line chart -->
+  <polyline points="80,200 130,160 180,140 230,100 280,80" stroke="#00d9ff" stroke-width="3" fill="none"/>
+  
+  <!-- Dots on chart -->
+  <circle cx="80" cy="200" r="4" fill="#fbbf24"/>
+  <circle cx="130" cy="160" r="4" fill="#fbbf24"/>
+  <circle cx="180" cy="140" r="4" fill="#fbbf24"/>
+  <circle cx="230" cy="100" r="4" fill="#fbbf24"/>
+  <circle cx="280" cy="80" r="4" fill="#fbbf24"/>
+  
+  <!-- Text -->
+  <text x="200" y="270" font-size="18" fill="#f0f9ff" text-anchor="middle" font-weight="bold">Accurate Results</text>
+</svg>
